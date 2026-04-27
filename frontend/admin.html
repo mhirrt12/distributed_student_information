@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <button class="logout" id="logoutBtn">Logout</button>
+    <h1>Admin Panel</h1>
+    
+    <h2>Add Course</h2>
+    <input id="courseName" placeholder="Course Name">
+    <input id="courseCode" placeholder="Course Code">
+    <input id="courseYear" placeholder="Year (e.g., 2025)">
+    <input id="courseSemester" placeholder="Semester">
+    <button id="addCourseBtn">Add Course</button>
+
+    <h2>Assign Teacher to Course</h2>
+    <select id="courseSelect"></select>
+    <select id="teacherSelect"></select>
+    <button id="assignTeacherBtn">Assign</button>
+<h2>Register New Teacher</h2>
+<input type="email" id="teacherEmail" placeholder="Teacher Email">
+<input type="password" id="teacherPassword" placeholder="Password">
+<input type="text" id="teacherName" placeholder="Full Name">
+<input type="text" id="teacherDept" placeholder="Department (optional)">
+<button id="registerTeacherBtn">Create Teacher</button>
+<div id="teacherResult"></div>
+
+<h2>Register New Student</h2>
+<input type="email" id="studentEmail" placeholder="Student Email">
+<input type="password" id="studentPassword" placeholder="Password">
+<input type="text" id="studentName" placeholder="Full Name">
+<input type="text" id="studentMajor" placeholder="Major (optional)">
+<input type="number" id="studentYear" placeholder="Enrollment Year (optional)">
+<button id="registerStudentBtn">Create Student</button>
+<div id="studentResult"></div>
+    <h2>All Courses</h2>
+    <div id="coursesList"></div>
+</div>
+<script src="admin.js"></script>
+</body>
+</html>
